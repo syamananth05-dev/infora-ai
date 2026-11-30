@@ -1,16 +1,16 @@
 {
- "t": "2026-11-23T13:31:34Z",
+ "t": "2026-11-30T14:16:15Z",
  "r": [
   {
    "n": "Gmail (Google MCP)",
    "s": "ok",
-   "x": 23,
+   "x": 30,
    "h": 200
   },
   {
    "n": "Google Drive (Google MCP)",
    "s": "ok",
-   "x": 9,
+   "x": 15,
    "h": 200
   },
   {
@@ -28,7 +28,7 @@
   {
    "n": "Google Sheets (Google MCP)",
    "s": "ok",
-   "x": 6,
+   "x": 9,
    "h": 200
   },
   {
@@ -40,7 +40,7 @@
   {
    "n": "Google Chat (Google MCP)",
    "s": "ok",
-   "x": 4,
+   "x": 9,
    "h": 200
   },
   {
